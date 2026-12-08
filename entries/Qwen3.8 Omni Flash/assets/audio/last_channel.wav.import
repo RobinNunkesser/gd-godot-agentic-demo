@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://6hy0pbofrmg2"
+path="res://.godot/imported/last_channel.wav-d88af8540bba5f6e7186e7c79cc53c5e.sample"
+
+[deps]
+
+source_file="res://entries/Qwen3.8 Omni Flash/assets/audio/last_channel.wav"
+dest_files=["res://.godot/imported/last_channel.wav-d88af8540bba5f6e7186e7c79cc53c5e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

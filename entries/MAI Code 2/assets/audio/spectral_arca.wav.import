@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bd3igyxe0nxyl"
+path="res://.godot/imported/spectral_arca.wav-1ab4f4ff2704983a3cbbd9b64b4496ff.sample"
+
+[deps]
+
+source_file="res://entries/MAI Code 2/assets/audio/spectral_arca.wav"
+dest_files=["res://.godot/imported/spectral_arca.wav-1ab4f4ff2704983a3cbbd9b64b4496ff.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

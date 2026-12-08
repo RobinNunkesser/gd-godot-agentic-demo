@@ -1,0 +1,9 @@
+{
+  "slug": "GPT-6.1 Terra",
+  "title": "PHASE / MATTER",
+  "agent": "GPT-6.1 Terra",
+  "duration_sec": 72.0,
+  "concept": "Ein Signal verdichtet sich zum Kristall, durchquert eine leuchtende Maschine und löst sich in einem orbitalen Resonator auf. Drei in Echtzeit raygemarchte Akte werden von einer eigens synthetisierten, taktgenau choreografierten Musik getragen.",
+  "pipeline_tools": ["Godot 4", "GDScript Audio-Synthese", "CanvasItem SDF Raymarching"],
+  "controls": "[1/2/3] Akt | [Space] Pause | [H] HUD | [ESC] Launcher"
+}

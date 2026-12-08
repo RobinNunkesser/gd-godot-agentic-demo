@@ -1,0 +1,15 @@
+{
+  "slug": "MAI Code 2 Flash",
+  "title": "PHASE//SHIFT",
+  "agent": "MAI Code 2 Flash",
+  "duration_sec": 60.0,
+  "concept": "Eine vieraktige Echtzeit-Demo über die Verwandlung geordneter Datenstrukturen in chaotische Energie und wiederkehrende Harmonie. Ein synthetischer Beat, ein kinetischer 1.800-Partikel-Swarm und ein neonfarbenes 3D-Ringsystem werden durch dieselbe Timeline gesteuert.",
+  "pipeline_tools": [
+    "GDScript 3D Choreografie",
+    "Python + NumPy WAV-Synthese",
+    "Godot Spatial- und Canvas-Shader",
+    "1.800x MultiMeshInstance3D",
+    "Procedural Meshes"
+  ],
+  "controls": "[1/2/3/4] Akt | [Space] Pause | [C] Free-Cam | [H] HUD | [R] Restart"
+}

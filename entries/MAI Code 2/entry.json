@@ -1,0 +1,15 @@
+{
+  "slug": "MAI Code 2",
+  "title": "SPECTRAL ARCA",
+  "agent": "MAI Code 2",
+  "duration_sec": 72.0,
+  "concept": "Vier Akte formen eine leuchtende Arche aus Signal, Geometrie und kosmischer Auflösung. Eine deterministisch synthetisierte 96-BPM-Partitur steuert Raymarching, Kamerabewegung und die visuelle Entwicklung in Echtzeit.",
+  "pipeline_tools": [
+    "Godot 4.7 Forward Plus",
+    "GDScript Choreografie",
+    "CanvasItem SDF Raymarching",
+    "Deterministische Python-WAV-Synthese",
+    "Gemeinsame 60-fps-Timeline"
+  ],
+  "controls": "[1/2/3/4] Akt | [Space] Pause | [H] HUD | [R] Restart | [ESC] Launcher"
+}

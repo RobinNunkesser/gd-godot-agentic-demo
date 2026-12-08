@@ -1,0 +1,76 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://entries/MAI Code 2/scripts/main.gd" id="1_main"]
+[ext_resource type="Shader" path="res://entries/MAI Code 2/shaders/spectral_arca.gdshader" id="2_shader"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_visual"]
+shader = ExtResource("2_shader")
+
+[node name="SpectralArca" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Visual" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_visual")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Hud" type="CanvasLayer" parent="."]
+layer = 20
+
+[node name="Margin" type="MarginContainer" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="Root" type="VBoxContainer" parent="Hud/Margin"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Header" type="VBoxContainer" parent="Hud/Margin/Root"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Title" type="Label" parent="Hud/Margin/Root/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "SPECTRAL ARCA"
+
+[node name="Act" type="Label" parent="Hud/Margin/Root/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.42, 0.72, 1)
+text = "ACT I // SIGNAL BLOOM"
+
+[node name="Readout" type="Label" parent="Hud/Margin/Root/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.84, 0.96, 1)
+text = "00:00.00 / 01:12.00"
+
+[node name="Spacer" type="Control" parent="Hud/Margin/Root"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Controls" type="Label" parent="Hud/Margin/Root"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.82, 0.92, 0.8)
+theme_override_font_sizes/font_size = 12
+text = "[1-4] Act   [Space] Pause   [H] HUD   [R] Restart   [ESC] Launcher"

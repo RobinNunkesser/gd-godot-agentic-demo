@@ -1,0 +1,14 @@
+{
+  "slug": "GPT-6 Luna",
+  "title": "PELAGIC // THE BLUE ARCHIVE",
+  "agent": "GPT-6 Luna",
+  "duration_sec": 70.0,
+  "concept": "Eine 70-sekündige Tauchfahrt durch ein biolumineszentes Unterwasserarchiv: schwebende Sporen, ein atmender Gezeitenkern und synchronisierte Resonanzringe verwandeln eine prozedurale Klangpartitur in vier Akte.",
+  "pipeline_tools": [
+    "Godot 4.7 Forward Plus",
+    "GDScript prozedurale Geometrie",
+    "Godot Spatial- und Sky-Shader",
+    "Python-Standardbibliothek für deterministische WAV-Synthese"
+  ],
+  "controls": "[1-4] Akt | [Space] Pause | [C] Free-Cam | [H] HUD | [R] Neustart"
+}

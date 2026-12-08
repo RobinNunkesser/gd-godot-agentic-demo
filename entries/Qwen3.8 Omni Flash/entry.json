@@ -1,0 +1,20 @@
+{
+  "slug": "Qwen3.8 Omni Flash",
+  "title": "SIGNAL // DER LETZTE KANAL",
+  "agent": "Qwen3.8 Omni Flash",
+  "duration_sec": 72.0,
+  "concept": "Ein Regennacht-Sendeturm, dessen alter Bildröhren-Empfänger gegen den Trägerverlust ankämpft: Vier Akte von Rauschen über Farbbalken-Synchronisation und Vollprogramm bis zur Abschaltung. Bild, Licht, Regen und die GPU-Compute-Ripples im nassen Asphalt werden ausschliesslich von sechs Envelopes gesteuert, die eine echte STFT-Analyse des vorher synthetisierten Soundtracks geliefert hat.",
+  "pipeline_tools": [
+    "Python + NumPy/SciPy: additive/FM/Schroeder-Synthese des 72s-Soundtracks",
+    "Echte STFT-Beat/Onset-Analyse (1024-Fenster, 72 Hz Hop, 513 FFT-Bins) -> timeline.json",
+    "Phasen-invarianter Comb-Filter-Beat-Tracker (erkennt 120/135 BPM pro Akt)",
+    "Blender 5.2 bpy: prozedurale Sende-/Röhren-Hardware mit PBR -> .glb",
+    "GLSL Compute (RenderingDevice): 256x256 Ripple-Feld für Vertex-Displacement + Emission",
+    "Godot Spatial-Shader: CRT-Phosphor mit Aperture-Grille, Scanlines, Barrel, Akt-Crossfade",
+    "Godot Sky-Shader: FBM-Wolken, Mond, vom Onset-Trigger gezündete Blitze",
+    "Godot Canvas-Shader: Post mit Chroma, Bandriss, Tonkopf-Jitter, Vignette",
+    "2400x MultiMeshInstance3D Regen mit INSTANCE_CUSTOM",
+    "GDScript Director: 4-Akt-Dramaturgie, Free-Cam, HUD, Headless-Testsuite"
+  ],
+  "controls": "[1/2/3/4] Akt | [Space] Pause | [C] Free-Cam (WASD/QE + Maus) | [H] HUD | [R] Neustart | [ESC] Launcher"
+}

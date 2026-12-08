@@ -1,0 +1,10 @@
+{
+  "duration_sec": 70.0,
+  "tempo_bpm": 96,
+  "acts": [
+    { "start_sec": 0.0, "name": "01 // LANTERN DESCENT", "palette": "sea-glass" },
+    { "start_sec": 17.5, "name": "02 // THE TIDAL ARCHIVE", "palette": "blue-amber" },
+    { "start_sec": 35.0, "name": "03 // SLEEPING CURRENT", "palette": "violet-coral" },
+    { "start_sec": 52.5, "name": "04 // SURFACE OF MEMORY", "palette": "dawn-mint" }
+  ]
+}

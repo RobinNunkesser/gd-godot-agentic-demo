@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://dtvven4higkg"
+path="res://.godot/imported/ripple_field.glsl-aea000247bcd42b5f4ffd6ac9bd70b4a.res"
+
+[deps]
+
+source_file="res://entries/Qwen3.8 Omni Flash/shaders/ripple_field.glsl"
+dest_files=["res://.godot/imported/ripple_field.glsl-aea000247bcd42b5f4ffd6ac9bd70b4a.res"]
+
+[params]
+
