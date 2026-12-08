@@ -1,0 +1,16 @@
+{
+  "slug": "Gemini 4 Hydrogen",
+  "title": "KINETIC SINGULARITY // 4.7",
+  "agent": "Gemini 4 Hydrogen (Context-Free)",
+  "duration_sec": 60.0,
+  "concept": "Audio-visual 4-act demoscene journey driven by a procedural 128 BPM NumPy synthesizer, GLSL Compute plasma field, KIFS/Gyroid SDF raymarched singularity core, and a 2,400-instance kinetic MultiMesh swarm.",
+  "pipeline_tools": [
+    "Python + NumPy FM/Additive Synth",
+    "ffmpeg MP3 Mastering",
+    "GLSL 450 Compute Shader (RenderingDevice)",
+    "3D SDF Raymarching + Sky Shader",
+    "2400x MultiMeshInstance3D Kinetic Swarm",
+    "Procedural ArrayMesh Monoliths"
+  ],
+  "controls": "[1-4] Act | [Space] Pause | [C] Free-Cam | [H] HUD | [R] Restart"
+}

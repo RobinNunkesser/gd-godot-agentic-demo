@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://dawdqlqwhkn5e"
+path="res://.godot/imported/plasma_field.glsl-97c7510ab5f5b922787623e614352ae1.res"
+
+[deps]
+
+source_file="res://entries/Gemini 4 Hydrogen/shaders/plasma_field.glsl"
+dest_files=["res://.godot/imported/plasma_field.glsl-97c7510ab5f5b922787623e614352ae1.res"]
+
+[params]
+

@@ -1,0 +1,24 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; but it can also be edited by hand.
+
+config_version=5
+
+[application]
+
+config/name="SYNTHESIS // 2026 (Agentic Demoscene)"
+config/description="Agentic Demoscene Showcase in Godot 4: NumPy FFT Beat/Onset-Timeline, Blender bpy Procedural .glb Architecture, GLSL SDF Raymarching & 2500x MultiMesh Kinetic Physics."
+config/tags=PackedStringArray("academic", "education", "demoscene", "agentic", "shaders", "3d")
+run/main_scene="res://scenes/launcher.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[autoload]
+
+LauncherNav="*res://scripts/launcher_nav.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"

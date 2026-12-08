@@ -1,0 +1,15 @@
+{
+  "slug": "Gemini 4 Hydrogen With Context",
+  "title": "SYNTHESIS // 2026",
+  "agent": "Gemini 4 Hydrogen (With Context)",
+  "duration_sec": 47.2,
+  "concept": "3-Akt-Showcase: GLSL SDF Raymarching, Blender bpy Kathedrale + 2500x MultiMesh & NumPy FFT Timeline.",
+  "pipeline_tools": [
+    "python3",
+    "numpy",
+    "blender bpy",
+    "glsl",
+    "godot 4.7 forward+"
+  ],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam | [H] HUD"
+}

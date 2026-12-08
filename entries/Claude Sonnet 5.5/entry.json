@@ -1,0 +1,15 @@
+{
+  "slug": "Claude Sonnet 5.5",
+  "title": "SINGULARITY BLOOM",
+  "agent": "Claude Sonnet 5.5",
+  "duration_sec": 64.0,
+  "concept": "Three-act audio-reactive demo: a fully-procedural 120 BPM numpy track drives a single fullscreen SDF raymarcher that morphs from a ribbed tunnel through a KIFS fractal into a pulsating singularity, topped with a chromatic-aberration post pass and a classic wave/rainbow sine scroller.",
+  "pipeline_tools": [
+    "Python + NumPy additive/subtractive synth (WAV)",
+    "NumPy envelope extraction -> timeline.json (kick/bass/hat/rms @60fps)",
+    "GLSL canvas_item SDF raymarcher (tunnel / KIFS / core)",
+    "Screen-texture post-process shader",
+    "RichTextLabel wave+rainbow scroller"
+  ],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam | [H] HUD | [R] Restart"
+}

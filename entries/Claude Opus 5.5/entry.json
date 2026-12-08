@@ -1,0 +1,18 @@
+{
+  "slug": "Claude Opus 5.5",
+  "title": "ORBITAL CANTICLE",
+  "agent": "Claude Opus 5.5 (Antigravity)",
+  "duration_sec": 72.0,
+  "concept": "A 72-second, 120-BPM canticle in D minor whose score is synthesized from scratch in numpy and exported with sample-exact events, so every kick ripples the 2304-column lattice, every lead note travels as a light packet along a (3,5) torus knot and the bass bends a sphere-traced Mandelbulb. All motion is a pure function of demo time and runs on the GPU (6000 photons, 1800 shards), which makes seeking, act jumps and headless verification trivial.",
+  "pipeline_tools": [
+    "python3 + numpy (score-driven additive/FM/supersaw synthesis, STFT filters, FFT convolution reverb, sidechain)",
+    "numpy STFT band analysis (60 fps RMS/low/mid/high envelopes)",
+    "ffmpeg (libmp3lame)",
+    "GDScript procedural geometry (parallel-transport torus-knot ArrayMesh, MultiMesh seeding)",
+    "Godot spatial shaders (GPU billboards, vertex-driven lattice, knot-curve shards)",
+    "GLSL sphere tracing (Mandelbulb in proxy cube, DEPTH write)",
+    "sky shader (fbm nebula + hashed star field), canvas_item post-FX",
+    "Godot 4.7 Forward+ (glow, ACES, fog)"
+  ],
+  "controls": "[1-5] Akt | [Space] Pause | [←/→] ±4 s | [R] Restart | [C] Free-Cam (WASD/QE, RMB-Look, Shift) | [H] HUD | [ESC] Launcher"
+}

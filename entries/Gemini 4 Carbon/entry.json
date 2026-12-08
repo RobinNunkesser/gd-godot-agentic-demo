@@ -1,0 +1,17 @@
+{
+  "slug": "Gemini 4 Carbon",
+  "title": "ALLOTROPE // C-6",
+  "agent": "Antigravity (Gemini 4 Carbon)",
+  "duration_sec": 63.75,
+  "concept": "4-Akt-Echtzeit-Metamorphose des Kohlenstoffs (sp2-Graphen -> C60-Fulleren & Gyroid-SDF -> 3600x sp3-Diamant-Supergitter) mit eigens in NumPy synthetisiertem 128-BPM-Soundtrack, Blender-5.2-PBR-Architektur und Hardware-Depth-Raymarching.",
+  "pipeline_tools": [
+    "python3",
+    "numpy dsp + 60hz fft",
+    "ffmpeg",
+    "blender 5.2 bpy",
+    "glsl sdf raymarching",
+    "3600x multimesh",
+    "godot 4.7 forward+"
+  ],
+  "controls": "[1-4] Akt | [Space] Pause | [C] Free-Cam | [R] Restart | [H] HUD"
+}

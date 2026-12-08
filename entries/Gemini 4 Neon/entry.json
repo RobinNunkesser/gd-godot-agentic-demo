@@ -1,0 +1,16 @@
+{
+  "slug": "Gemini 4 Neon",
+  "title": "NEON SINGULARITY // EVENT HORIZON",
+  "agent": "Gemini 4 Neon (Antigravity)",
+  "duration_sec": 72.0,
+  "concept": "4-Akt-Echtzeit-Demoscene: 128-BPM-Synthesizer-Soundtrack mit 60-Hz-Stem-/FFT-Timeline, 3D-GLSL-SDF-Raymarching, Blender-bpy-Architektur & 3000x MultiMesh-Schwarm.",
+  "pipeline_tools": [
+    "python3",
+    "numpy",
+    "ffmpeg",
+    "blender bpy",
+    "glsl",
+    "godot 4.7 forward+"
+  ],
+  "controls": "[1-4] Akt | [Space] Pause | [C] Free-Cam | [H] HUD | [R] Restart"
+}

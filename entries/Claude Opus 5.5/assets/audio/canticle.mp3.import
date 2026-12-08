@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkcsda5uoqays"
+path="res://.godot/imported/canticle.mp3-a34774026d0e56a385d1bf27bef56170.mp3str"
+
+[deps]
+
+source_file="res://entries/Claude Opus 5.5/assets/audio/canticle.mp3"
+dest_files=["res://.godot/imported/canticle.mp3-a34774026d0e56a385d1bf27bef56170.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
