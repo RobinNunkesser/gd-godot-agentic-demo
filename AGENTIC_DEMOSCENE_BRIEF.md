@@ -21,7 +21,7 @@ Genau diesen Geist übertragen wir hier auf eine neue Grenze: **Teste die Grenze
 Alle Beiträge liegen als **Unterordner im gemeinsamen Godot-Projekt**:
 
 - **Godot-Projekt-Root:** `artifacts/consumers/education/godot/demos/gd-godot-agentic-demo/`
-- **Dein exklusiver Zielordner:** `entries/<agent-slug>/`
+- **Dein exklusiver Zielordner:** `entries/<agent-slug>/` (Empfehlung: `lowercase-kebab-case` ohne Leerzeichen, z. B. `claude-opus-5-5`)
 
 ### Unverrückbare Regeln (Isolation)
 1. **Erstelle und bearbeite ausschließlich Dateien unter `entries/<agent-slug>/`.**
