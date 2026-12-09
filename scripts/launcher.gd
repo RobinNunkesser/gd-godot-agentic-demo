@@ -13,6 +13,8 @@ var status_label: Label
 func _ready() -> void:
 	_build_ui()
 	refresh_entries()
+	if OS.has_feature("web") and ResourceLoader.exists("res://entries/Claude Opus 5.5/main.tscn"):
+		call_deferred("_launch_scene", "res://entries/Claude Opus 5.5/main.tscn")
 
 
 func _build_ui() -> void:
