@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+	<title>$GODOT_PROJECT_NAME</title>
+	<style>
+		html, body, #canvas {
+			margin: 0;
+			padding: 0;
+			border: 0;
+			width: 100%;
+			height: 100%;
+			background: #000000;
+			overflow: hidden;
+		}
+		body {
+			color: #e2e8f0;
+			font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+			touch-action: none;
+		}
+		#canvas {
+			display: block;
+		}
+		#canvas:focus {
+			outline: none;
+		}
+		#status {
+			position: fixed;
+			inset: 0;
+			background: #000000;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			z-index: 20;
+			transition: opacity 0.35s ease;
+		}
+		#status.hidden {
+			opacity: 0;
+			pointer-events: none;
+		}
+		#preloader-sparks {
+			position: fixed;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			pointer-events: none;
+		}
+		.loader-box {
+			position: relative;
+			z-index: 2;
+			width: min(420px, 80vw);
+			text-align: center;
+		}
+		.loader-title {
+			font-size: 1.05rem;
+			letter-spacing: 0.22em;
+			text-transform: uppercase;
+			color: #38bdf8;
+			margin-bottom: 18px;
+			font-weight: 600;
+		}
+		.progress-track {
+			width: 100%;
+			height: 8px;
+			border-radius: 999px;
+			background: rgba(255, 255, 255, 0.1);
+			overflow: hidden;
+			box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
+		}
+		.progress-fill {
+			width: 0%;
+			height: 100%;
+			border-radius: 999px;
+			background: linear-gradient(90deg, #0ea5e9, #38bdf8, #facc15);
+			transition: width 0.12s linear;
+		}
+		#status-notice {
+			margin-top: 12px;
+			font-size: 0.8rem;
+			color: #94a3b8;
+			letter-spacing: 0.06em;
+		}
+	</style>
+	$GODOT_HEAD_INCLUDE
+</head>
+<body>
+	<canvas id="canvas">Your browser does not support HTML5 canvas.</canvas>
+
+	<div id="status">
+		<canvas id="preloader-sparks"></canvas>
+		<div class="loader-box">
+			<div class="loader-title">$GODOT_PROJECT_NAME</div>
+			<div class="progress-track">
+				<div id="progress-fill" class="progress-fill"></div>
+			</div>
+			<div id="status-notice">Loading WASM &amp; Assets… 0%</div>
+		</div>
+	</div>
+
+	<script src="$GODOT_URL"></script>
+	<script>
+		const GODOT_CONFIG = $GODOT_CONFIG;
+		const statusOverlay = document.getElementById("status");
+		const progressFill = document.getElementById("progress-fill");
+		const statusNotice = document.getElementById("status-notice");
+		const sparkCanvas = document.getElementById("preloader-sparks");
+		const ctx = sparkCanvas.getContext("2d");
+
+		let loadProgress = 0.0;
+		let animActive = true;
+		const sparks = Array.from({ length: 48 }, (_, i) => ({
+			angle: (i / 48) * Math.PI * 2,
+			radius: 60 + (i % 7) * 24,
+			speed: 0.6 + (i % 5) * 0.25,
+			color: i % 3 === 0 ? "#facc15" : "#38bdf8"
+		}));
+
+		function resizeSparks() {
+			sparkCanvas.width = window.innerWidth;
+			sparkCanvas.height = window.innerHeight;
+		}
+		window.addEventListener("resize", resizeSparks);
+		resizeSparks();
+
+		let lastT = performance.now();
+		function drawSparks(now) {
+			if (!animActive) return;
+			const dt = Math.min(0.05, (now - lastT) / 1000);
+			lastT = now;
+			const w = sparkCanvas.width;
+			const h = sparkCanvas.height;
+			ctx.fillStyle = "rgba(0, 0, 0, 0.22)";
+			ctx.fillRect(0, 0, w, h);
+
+			const cx = w * 0.5;
+			const cy = h * 0.5;
+			const squeeze = 1.0 - loadProgress * 0.45;
+			for (const s of sparks) {
+				s.angle += s.speed * (1.0 + loadProgress * 2.2) * dt;
+				const r = s.radius * squeeze;
+				const x = cx + Math.cos(s.angle) * r;
+				const y = cy + Math.sin(s.angle) * r * 0.72;
+				ctx.beginPath();
+				ctx.arc(x, y, 2.2, 0, Math.PI * 2);
+				ctx.fillStyle = s.color;
+				ctx.fill();
+			}
+			requestAnimationFrame(drawSparks);
+		}
+		requestAnimationFrame(drawSparks);
+
+		if (!Engine.isWebGLAvailable()) {
+			statusNotice.textContent = "WebGL 2 is required to run this demo.";
+		} else {
+			const engine = new Engine(GODOT_CONFIG);
+			engine.startGame({
+				onProgress: function (current, total) {
+					if (total > 0) {
+						loadProgress = Math.min(1.0, current / total);
+						const pct = Math.round(loadProgress * 100);
+						progressFill.style.width = pct + "%";
+						statusNotice.textContent = "Loading WASM & Assets… " + pct + "%";
+					}
+				}
+			}).then(() => {
+				statusOverlay.classList.add("hidden");
+				setTimeout(() => {
+					animActive = false;
+					statusOverlay.remove();
+				}, 400);
+			}, (err) => {
+				animActive = false;
+				statusNotice.textContent = "Error: " + (err && err.message ? err.message : err);
+			});
+		}
+	</script>
+</body>
+</html>
