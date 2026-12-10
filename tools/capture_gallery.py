@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Captures a real GPU screenshot of every entry under entries/*/main.tscn
-using the shared `godot_asset_pipeline.qa` module.
+using the shared `agentic_asset_pipeline.qa` module.
 
 Usage:
   python3 tools/capture_gallery.py [output_dir] [wait_sec]
@@ -14,11 +14,11 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-_PKG_ROOT = PROJECT_ROOT.parents[4] / "packages" / "godot" / "godot-asset-pipeline"
+_PKG_ROOT = PROJECT_ROOT.parents[4] / "packages" / "python" / "pypi-agentic-asset-pipeline"
 if _PKG_ROOT.is_dir() and str(_PKG_ROOT) not in sys.path:
     sys.path.insert(0, str(_PKG_ROOT))
 
-from godot_asset_pipeline.qa import capture_gallery  # noqa: E402
+from agentic_asset_pipeline.qa import capture_gallery  # noqa: E402
 
 
 def main() -> int:
